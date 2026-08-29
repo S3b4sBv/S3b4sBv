@@ -10,7 +10,7 @@
 - 💻 Programando en **Java** y **C++**
 - 🌱 Explorando automatización de procesos con **n8n** (integraciones con IA, Telegram, Trello, Google Sheets)
 - 🛠️ Me interesa el diseño de arquitecturas de software, UX/HCI y buenas prácticas de análisis y diseño de sistemas (UML)
-- 📫 Contacto: **sc2697002@gmail.com** | [LinkedIn](https://linkedin.com/in/TU_USUARIO)
+- 📫 Contacto: **sc2697002@gmail.com** | [LinkedIn](https://linkedin.com/in/S3b4sBv)
 
 ---
 
