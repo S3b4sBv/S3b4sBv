@@ -98,9 +98,8 @@ Migración de un sitio web de turismo de HTML con tablas a Bootstrap 4.5.2.
 
 ## 📊 Estadísticas de GitHub
 
-![Stats](https://github-readme-stats.vercel.app/api?username=S3b4sBv&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=S3b4sBv&layout=compact&theme=tokyonight&hide_border=true)
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=S3b4sBv&theme=tokyonight&hide_border=true)
+![Stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=S3b4sBv&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Top Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=S3b4sBv&layout=compact&theme=tokyonight&hide_border=true)
 
 
 ## 🌐 Conecta conmigo
