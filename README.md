@@ -6,16 +6,16 @@
 
 ## 🧑‍💻 Sobre mí
 
-- 🎓 Estudiante de **7mo ciclo de Ingeniería de Sistemas** en la **UPN (Universidad Privada del Norte)**, Perú
+- 🎓 Estudiante de **8vo ciclo de Ingeniería de Sistemas** en la **UPN (Universidad Privada del Norte)**, Perú
 - 📚 Cursando actualmente: **Sistemas Operativos, Soluciones Web, Diseño Web, Redes e Interacción Humano-Computador (HCI)**
 - 💻 Programando en **Java** y **C++**
 - 🌱 Explorando automatización de procesos con **n8n** (integraciones con IA, Telegram, Trello, Google Sheets)
 - 🛠️ Me interesa el diseño de arquitecturas de software, UX/HCI y buenas prácticas de análisis y diseño de sistemas (UML)
-- 📫 Contacto: **TU_CORREO@ejemplo.com** | [LinkedIn](https://linkedin.com/in/TU_USUARIO)
+- 📫 Contacto: **sc2697002@gmail.com** | [LinkedIn](https://linkedin.com/in/TU_USUARIO)
 
 ---
 
-## 🧰 Stack y herramientas
+## 🧰 Stack 
 
 **Lenguajes**
 
