@@ -1,6 +1,9 @@
 <div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:06b6d4&height=210&section=header&text=Hola,%20soy%20Sebastian%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ingeniería%20de%20Sistemas%20|%20Desarrollo%20Web%20%26%20Automatización%20con%20IA&descAlignY=57&descSize=16)
+# Hola, soy Sebastian 👋
+**Ingeniería de Sistemas · Desarrollo Web & Automatización con IA**
+
+<br/>
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=640&lines=Estudiante+de+Ingenier%C3%ADa+de+Sistemas+%E2%80%94+UPN+%F0%9F%8E%93;Desarrollo+Web+%26+Apps+con+Firebase+%F0%9F%94%A5;Automatizaci%C3%B3n+de+procesos+con+n8n+%2B+IA+%E2%9A%99%EF%B8%8F;Arquitectura+de+Software+%26+UML+%F0%9F%93%90)
 
@@ -65,8 +68,12 @@ Soy estudiante de **8vo ciclo de Ingeniería de Sistemas** en la **UPN (Universi
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=S3b4sBv&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-<img height="175" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=S3b4sBv&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=S3b4sBv&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=S3b4sBv&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+<br/>
+
+<img height="170" src="https://github-readme-streak-stats.demolab.com?user=S3b4sBv&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
@@ -74,8 +81,7 @@ Soy estudiante de **8vo ciclo de Ingeniería de Sistemas** en la **UPN (Universi
 
 <div align="center">
 
-💬 **¿Colaboramos en algún proyecto o automatización?** Escríbeme por [LinkedIn](https://linkedin.com/in/S3b4sBv) o a **sc2697002@gmail.com**
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:6366f1&height=100&section=footer)
+💬 **¿Colaboramos en algún proyecto o automatización?**
+Escríbeme por [LinkedIn](https://linkedin.com/in/S3b4sBv) o a **sc2697002@gmail.com**
 
 </div>
