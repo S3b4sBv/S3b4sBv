@@ -68,12 +68,12 @@ Soy estudiante de **8vo ciclo de Ingeniería de Sistemas** en la **UPN (Universi
 
 <div align="center">
 
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=S3b4sBv&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=S3b4sBv&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img height="150" src="https://github-stats-extended.vercel.app/api?username=S3b4sBv&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+<img height="150" src="https://github-stats-extended.vercel.app/api/top-langs/?username=S3b4sBv&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <br/>
 
-<img height="170" src="https://github-readme-streak-stats.demolab.com?user=S3b4sBv&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img height="150" src="https://streak-stats.demolab.com?user=S3b4sBv&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
