@@ -1,96 +1,61 @@
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:06b6d4&height=220&section=header&text=Hola,%20soy%20Sebastian%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudiante%20de%20Ingeniería%20de%20Sistemas%20|%20Perú&descAlignY=55&descSize=18)
+<div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=600&lines=Estudiante+de+Ingenier%C3%ADa+de+Sistemas+%F0%9F%8E%93;Desarrollo+Web+%26+Automatizaci%C3%B3n+%E2%9A%99%EF%B8%8F;Explorando+n8n%2C+Java+y+Firebase+%F0%9F%9A%80;Aprendiendo+algo+nuevo+cada+d%C3%ADa+%F0%9F%92%A1)
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:06b6d4&height=210&section=header&text=Hola,%20soy%20Sebastian%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ingeniería%20de%20Sistemas%20|%20Desarrollo%20Web%20%26%20Automatización%20con%20IA&descAlignY=57&descSize=16)
+
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=640&lines=Estudiante+de+Ingenier%C3%ADa+de+Sistemas+%E2%80%94+UPN+%F0%9F%8E%93;Desarrollo+Web+%26+Apps+con+Firebase+%F0%9F%94%A5;Automatizaci%C3%B3n+de+procesos+con+n8n+%2B+IA+%E2%9A%99%EF%B8%8F;Arquitectura+de+Software+%26+UML+%F0%9F%93%90)
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/S3b4sBv)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sc2697002@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/S3b4sBv)
+
+</div>
 
 ---
 
 ## 🧑‍💻 Sobre mí
 
-- 🎓 Estudiante de **8vo ciclo de Ingeniería de Sistemas** en la **UPN (Universidad Privada del Norte)**, Perú
-- 💻 Programando en **Java** y **C++**
-- 🌱 Explorando automatización de procesos con **n8n** (integraciones con IA, Telegram, Trello, Google Sheets)
-- 🛠️ Me interesa el diseño de arquitecturas de software, UX/HCI y buenas prácticas de análisis y diseño de sistemas (UML)
-- 📫 Contacto: **sc2697002@gmail.com** | [LinkedIn](https://linkedin.com/in/S3b4sBv)
+Soy estudiante de **8vo ciclo de Ingeniería de Sistemas** en la **UPN (Universidad Privada del Norte)**, Perú. Me enfoco en construir **aplicaciones web funcionales** y **flujos de automatización inteligente** que conectan herramientas reales con IA.
+
+- 🔭 **Enfoque actual:** Desarrollo web con **JavaScript / Firebase / Java** y automatización de procesos con **n8n + Google Gemini**.
+- 📐 **Intereses técnicos:** Arquitectura de software, modelado UML, interacción humano-computador (UX/HCI) e integración de APIs.
+- ⚡ **Mentalidad:** Transformar necesidades reales (desde hojas de Excel hasta flujos de equipo) en sistemas prácticos y medibles.
 
 ---
 
-## 🧰 Stack 
+## 🧰 Stack Tecnológico
 
-**Lenguajes**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Frameworks y librerías**
-
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
-![JSP/Servlets](https://img.shields.io/badge/JSP%2FServlets-007396?style=for-the-badge&logo=java&logoColor=white)
-
-**Backend, bases de datos y despliegue**
-
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-**Automatización, redes y sistemas**
-
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![CentOS](https://img.shields.io/badge/CentOS-262577?style=for-the-badge&logo=centos&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-**Herramientas**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
+| Categoría | Tecnologías |
+| :--- | :--- |
+| **Lenguajes** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **Web & UI** | ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white) ![JSP/Servlets](https://img.shields.io/badge/JSP%2FServlets-007396?style=flat-square&logo=java&logoColor=white) |
+| **Backend & Cloud** | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
+| **Automatización & IA** | ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
+| **Redes & Herramientas** | ![Cisco Packet Tracer](https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white) ![CentOS](https://img.shields.io/badge/CentOS-262577?style=flat-square&logo=centos&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=flat-square&logo=eclipseide&logoColor=white) |
 
 ---
 
-## 🚀 Proyectos destacados
+## 🚀 Proyectos Destacados
 
-### 🏋️ GymTracker
-Progressive Web App para registrar entrenamientos, nacida de un Excel de seguimiento personal.
-- Firebase Auth + Firestore
-- Gráficos de progreso con Chart.js
-- Detección de PRs, racha de entrenamiento y frecuencia por grupo muscular
-- Timer de descanso con vibración/audio
-- 🔗 [Ver demo](https://shimmering-travesseiro-09dde6.netlify.app)
-
-### 📰 Impacto Perú (Peruinforma)
-Portal de noticias multi-página en español, proyecto del curso de Interacción Humano-Computador.
-- Sistema de autenticación con roles (admin/usuario)
-- Comentarios, reportes, favoritos y noticia destacada fijada por admin
-- Perfiles de usuario con foto
-- Categorías: Política, Deportes, Economía, Tecnología, Internacional
-
-### 🤖 Sistema de tareas con n8n + Trello + IA
-Automatización de flujo de trabajo tipo entorno laboral real.
-- Telegram → clasificación automática con Gemini (categoría/prioridad) → tarjeta en Trello
-- Trigger de Trello al completar tarjetas → actualiza Google Sheets
-- Reporte ejecutivo semanal generado por IA y enviado por Telegram
-
-### 🗺️ Turismo en Perú
-Migración de un sitio web de turismo de HTML con tablas a Bootstrap 4.5.2.
-- Navbar responsive con menú hamburguesa
-- Layout en grid
-- Dashboard con gráficos usando Chart.js
+| 🏋️ GymTracker (PWA) | 🤖 Sistema de Tareas con n8n + IA |
+| :--- | :--- |
+| **App web progresiva** para seguimiento de entrenamientos, nacida a partir de un Excel personal.<br><br>• Auth y persistencia en tiempo real con **Firebase Auth + Firestore**<br>• Gráficos de progreso con **Chart.js** y detección automática de PRs<br>• Racha de entrenamiento, frecuencia muscular y timer con vibración/audio<br><br>`PWA` `Firebase` `Chart.js` `JavaScript` · [🔗 Ver demo en vivo](https://shimmering-travesseiro-09dde6.netlify.app) | **Automatización integral** de tareas pensada para un entorno laboral real.<br><br>• Mensajes en **Telegram** clasificados por **Gemini** (categoría/prioridad) → tarjeta en **Trello**<br>• Trigger al completar tareas → actualización automática en **Google Sheets**<br>• Reporte ejecutivo semanal redactado por IA y enviado por Telegram<br><br>`n8n` `Google Gemini` `Telegram API` `Trello` `Sheets` |
+| **📰 Impacto Perú (Peruinforma)** | **🗺️ Turismo en Perú** |
+| **Portal de noticias multi-página** en español enfocado en usabilidad (HCI).<br><br>• Autenticación con roles (**admin / usuario**) y perfiles con foto<br>• Comentarios, reportes, favoritos y noticia destacada fijada por admin<br>• Secciones de Política, Deportes, Economía, Tecnología e Internacional<br><br>`HTML5` `CSS3` `JavaScript` `UX/HCI` | **Modernización web** migrando una interfaz clásica basada en tablas a diseño responsivo.<br><br>• Refactorización completa a **Bootstrap 4.5.2** con navbar tipo hamburguesa<br>• Sistema de grillas adaptable a móvil y escritorio<br>• Dashboard estadístico interactivo con **Chart.js**<br><br>`Bootstrap` `Chart.js` `Responsive Design` |
 
 <details>
-<summary><b>📂 Ver más proyectos</b></summary>
+<summary><b>📂 Ver más proyectos académicos, automatizaciones y sistemas</b></summary>
 
-- **Suite UML para plataforma e-commerce** — Diagrama de casos de uso, matriz de trazabilidad, diagrama de clases de negocio, diagrama de actividades y especificación de casos de uso (curso de Análisis y Diseño de Sistemas).
-- **Evaluación de la Ciberseguridad en Entornos de Computación en la Nube** — Investigación sobre controles de ciberseguridad y exposición a vulnerabilidades en organizaciones peruanas que usan AWS/Azure/GCP.
-- **CRUD "Proveedores" (Java EE)** — Sistema construido con JSP, Servlets, JavaBean, JDBC y MySQL para el curso de Soluciones Web.
-- **Ferretería Tumi** — App de inventario para ferretería, desplegada en Vercel.
-- **Flujo n8n con Wikipedia + IA** — Envío diario automático de curiosidades por correo usando un AI Agent con Gemini y la herramienta de Wikipedia, con registro en Google Sheets.
+<br/>
+
+| Proyecto | Descripción | Stack / Enfoque |
+| :--- | :--- | :--- |
+| **Ferretería Tumi** | Aplicación web de inventario para ferretería desplegada en la nube | `Web App` `Vercel` |
+| **CRUD "Proveedores"** | Sistema web empresarial para gestión de proveedores (curso Soluciones Web) | `Java EE` `JSP` `Servlets` `JDBC` `MySQL` |
+| **Flujo n8n + Wikipedia + IA** | Envío diario automático de curiosidades por correo con agente IA y registro en Sheets | `n8n` `Gemini` `Wikipedia` `Google Sheets` |
+| **Suite UML E-commerce** | Casos de uso, matriz de trazabilidad, clases de negocio, actividades y especificaciones | `UML` `Análisis y Diseño` |
+| **Ciberseguridad en la Nube** | Evaluación de controles y vulnerabilidades en organizaciones peruanas (AWS/Azure/GCP) | `Cloud Security` `Investigación` |
 
 </details>
 
@@ -98,14 +63,19 @@ Migración de un sitio web de turismo de HTML con tablas a Bootstrap 4.5.2.
 
 ## 📊 Estadísticas de GitHub
 
-![Stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=S3b4sBv&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=S3b4sBv&layout=compact&theme=tokyonight&hide_border=true)
+<div align="center">
 
+<img height="175" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=S3b4sBv&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+<img height="175" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=S3b4sBv&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
-## 🌐 Conecta conmigo
+</div>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU_USUARIO)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:TU_CORREO@ejemplo.com)
-[![Portafolio](https://img.shields.io/badge/Portafolio-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://TU_PORTAFOLIO.com)
+---
+
+<div align="center">
+
+💬 **¿Colaboramos en algún proyecto o automatización?** Escríbeme por [LinkedIn](https://linkedin.com/in/S3b4sBv) o a **sc2697002@gmail.com**
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:6366f1&height=100&section=footer)
+
+</div>
