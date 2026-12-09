@@ -9,7 +9,7 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/S3b4sBv)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sebastian-cardenas-carrasco-b73081340/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sc2697002@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/S3b4sBv)
 
@@ -99,6 +99,6 @@ Soy estudiante de **8vo ciclo de Ingeniería de Sistemas** en la **UPN (Universi
 <div align="center">
 
 💬 **¿Colaboramos en algún proyecto o automatización?**
-Escríbeme por [LinkedIn](https://linkedin.com/in/S3b4sBv) o a **sc2697002@gmail.com**
+Escríbeme por [LinkedIn](https://www.linkedin.com/in/sebastian-cardenas-carrasco-b73081340/) o a **sc2697002@gmail.com**
 
 </div>
