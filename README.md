@@ -1,11 +1,13 @@
 <div align="center">
 
-# Hola, soy Sebastian 👋
-**Ingeniería de Sistemas · Desarrollo Web & Automatización con IA**
+🌐 **🇬🇧 English** &nbsp;|&nbsp; [🇪🇸 Leer en Español](./README.es.md)
+
+# Hi, I'm Sebastian 👋
+**Systems Engineering · Web Development & AI Automation**
 
 <br/>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=640&lines=Estudiante+de+Ingenier%C3%ADa+de+Sistemas+%E2%80%94+UPN+%F0%9F%8E%93;Desarrollo+Web+%26+Apps+con+Firebase+%F0%9F%94%A5;Automatizaci%C3%B3n+de+procesos+con+n8n+%2B+IA+%E2%9A%99%EF%B8%8F;Arquitectura+de+Software+%26+UML+%F0%9F%93%90)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=640&lines=Systems+Engineering+Student+%E2%80%94+UPN+%F0%9F%8E%93;Web+Development+%26+Firebase+Apps+%F0%9F%94%A5;Process+Automation+with+n8n+%2B+AI+%E2%9A%99%EF%B8%8F;Software+Architecture+%26+UML+%F0%9F%93%90)
 
 <br/>
 
@@ -17,13 +19,13 @@
 
 ---
 
-## 🧑‍💻 Sobre mí
+## 🧑‍💻 About Me
 
-Soy estudiante de **8vo ciclo de Ingeniería de Sistemas** en la **UPN (Universidad Privada del Norte)**, Perú. Me enfoco en construir **aplicaciones web funcionales** y **flujos de automatización inteligente** que conectan herramientas reales con IA.
+I'm an **8th-semester Systems Engineering student** at **UPN (Universidad Privada del Norte)**, Peru. I focus on building **functional web applications** and **intelligent automation workflows** that connect real-world tools with AI.
 
-- 🔭 **Enfoque actual:** Desarrollo web con **JavaScript / Firebase / Java** y automatización de procesos con **n8n + Google Gemini**.
-- 📐 **Intereses técnicos:** Arquitectura de software, modelado UML, interacción humano-computador (UX/HCI) e integración de APIs.
-- ⚡ **Mentalidad:** Transformar necesidades reales (desde hojas de Excel hasta flujos de equipo) en sistemas prácticos y medibles.
+- 🔭 **Current focus:** Web development with **JavaScript / Firebase / Java** and process automation using **n8n + Google Gemini**.
+- 📐 **Technical interests:** Software architecture, UML modeling, Human-Computer Interaction (UX/HCI), and API integrations.
+- ⚡ **Mindset:** Turning everyday workflows (from spreadsheets to team task pipelines) into practical, measurable systems.
 
 ---
 
@@ -56,32 +58,32 @@ Soy estudiante de **8vo ciclo de Ingeniería de Sistemas** en la **UPN (Universi
 
 ---
 
-## 🚀 Proyectos Destacados
+## 🚀 Featured Projects
 
-| 🏋️ GymTracker (PWA) | 🤖 Sistema de Tareas con n8n + IA |
+| 🏋️ GymTracker (PWA) | 🤖 Task Automation System (n8n + AI) |
 | :--- | :--- |
-| **App web progresiva** para seguimiento de entrenamientos, nacida a partir de un Excel personal.<br><br>• Auth y persistencia en tiempo real con **Firebase Auth + Firestore**<br>• Gráficos de progreso con **Chart.js** y detección automática de PRs<br>• Racha de entrenamiento, frecuencia muscular y timer con vibración/audio<br><br>`PWA` `Firebase` `Chart.js` `JavaScript` · [🔗 Ver demo en vivo](https://shimmering-travesseiro-09dde6.netlify.app) | **Automatización integral** de tareas pensada para un entorno laboral real.<br><br>• Mensajes en **Telegram** clasificados por **Gemini** (categoría/prioridad) → tarjeta en **Trello**<br>• Trigger al completar tareas → actualización automática en **Google Sheets**<br>• Reporte ejecutivo semanal redactado por IA y enviado por Telegram<br><br>`n8n` `Google Gemini` `Telegram API` `Trello` `Sheets` |
+| **Progressive Web App** for workout tracking, evolved from a personal Excel sheet.<br><br>• Real-time auth and storage with **Firebase Auth + Firestore**<br>• Progress charts with **Chart.js** and automatic PR detection<br>• Workout streaks, muscle group frequency, and rest timer with audio/vibration<br><br>`PWA` `Firebase` `Chart.js` `JavaScript` · [🔗 Live Demo](https://shimmering-travesseiro-09dde6.netlify.app) | **End-to-end task workflow automation** designed for real team operations.<br><br>• **Telegram** messages auto-classified by **Gemini** (category/priority) → **Trello** card<br>• Trello completion trigger → automatic sync with **Google Sheets**<br>• Weekly AI-generated executive summary sent via Telegram<br><br>`n8n` `Google Gemini` `Telegram API` `Trello` `Sheets` |
 | **📰 Impacto Perú (Peruinforma)** | **🗺️ Turismo en Perú** |
-| **Portal de noticias multi-página** en español enfocado en usabilidad (HCI).<br><br>• Autenticación con roles (**admin / usuario**) y perfiles con foto<br>• Comentarios, reportes, favoritos y noticia destacada fijada por admin<br>• Secciones de Política, Deportes, Economía, Tecnología e Internacional<br><br>`HTML5` `CSS3` `JavaScript` `UX/HCI` | **Modernización web** migrando una interfaz clásica basada en tablas a diseño responsivo.<br><br>• Refactorización completa a **Bootstrap 4.5.2** con navbar tipo hamburguesa<br>• Sistema de grillas adaptable a móvil y escritorio<br>• Dashboard estadístico interactivo con **Chart.js**<br><br>`Bootstrap` `Chart.js` `Responsive Design` |
+| **Multi-page news portal** in Spanish focused on usability & HCI principles.<br><br>• Role-based authentication (**admin / user**) and profile pictures<br>• Comments, reports, favorites, and admin-pinned featured news<br>• Categories: Politics, Sports, Economy, Tech, and International<br><br>`HTML5` `CSS3` `JavaScript` `UX/HCI` | **Web modernization** migrating a legacy table-based layout to responsive design.<br><br>• Full refactor to **Bootstrap 4.5.2** with mobile hamburger navbar<br>• Responsive grid system across desktop and mobile<br>• Interactive statistics dashboard powered by **Chart.js**<br><br>`Bootstrap` `Chart.js` `Responsive Design` |
 
 <details>
-<summary><b>📂 Ver más proyectos académicos, automatizaciones y sistemas</b></summary>
+<summary><b>📂 View more academic projects, automations & systems</b></summary>
 
 <br/>
 
-| Proyecto | Descripción | Stack / Enfoque |
+| Project | Description | Stack / Focus |
 | :--- | :--- | :--- |
-| **Ferretería Tumi** | Aplicación web de inventario para ferretería desplegada en la nube | `Web App` `Vercel` |
-| **CRUD "Proveedores"** | Sistema web empresarial para gestión de proveedores (curso Soluciones Web) | `Java EE` `JSP` `Servlets` `JDBC` `MySQL` |
-| **Flujo n8n + Wikipedia + IA** | Envío diario automático de curiosidades por correo con agente IA y registro en Sheets | `n8n` `Gemini` `Wikipedia` `Google Sheets` |
-| **Suite UML E-commerce** | Casos de uso, matriz de trazabilidad, clases de negocio, actividades y especificaciones | `UML` `Análisis y Diseño` |
-| **Ciberseguridad en la Nube** | Evaluación de controles y vulnerabilidades en organizaciones peruanas (AWS/Azure/GCP) | `Cloud Security` `Investigación` |
+| **Ferretería Tumi** | Hardware store inventory web app deployed to the cloud | `Web App` `Vercel` |
+| **Suppliers CRUD (Java EE)** | Enterprise web system for supplier management (Web Solutions course) | `Java EE` `JSP` `Servlets` `JDBC` `MySQL` |
+| **n8n + Wikipedia + AI Flow** | Daily automated fun-fact emails powered by a Gemini AI Agent and logged in Sheets | `n8n` `Gemini` `Wikipedia` `Google Sheets` |
+| **E-commerce UML Suite** | Use case diagrams, traceability matrix, business classes, activity diagrams & specs | `UML` `Systems Analysis` |
+| **Cloud Cybersecurity Study** | Assessment of security controls and vulnerability exposure in Peruvian organizations (AWS/Azure/GCP) | `Cloud Security` `Research` |
 
 </details>
 
 ---
 
-## 📊 Estadísticas de GitHub
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -98,7 +100,7 @@ Soy estudiante de **8vo ciclo de Ingeniería de Sistemas** en la **UPN (Universi
 
 <div align="center">
 
-💬 **¿Colaboramos en algún proyecto o automatización?**
-Escríbeme por [LinkedIn](https://www.linkedin.com/in/sebastian-cardenas-carrasco-b73081340/) o a **sc2697002@gmail.com**
+💬 **Want to collaborate on a project or automation?**
+Reach out on [LinkedIn](https://www.linkedin.com/in/sebastian-cardenas-carrasco-b73081340/) or email **sc2697002@gmail.com**
 
 </div>
